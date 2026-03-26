@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evans Morara Manyara | Web Developer & UI/UX Strategist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #4F46E5, #9333EA);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 scroll-smooth">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <span class="text-xl font-bold tracking-tight">Manyara<span class="text-indigo-600"> Evans</span></span>
+            <div class="space-x-8 hidden md:flex font-medium text-sm text-slate-600">
+                <a href="#home" class="hover:text-indigo-600 transition">Home</a>
+                <a href="#projects" class="hover:text-indigo-600 transition">Projects</a>
+                <a href="#skills" class="hover:text-indigo-600 transition">Skills</a>
+                <a href="#contact" class="hover:text-indigo-600 transition text-indigo-600 border border-indigo-600 px-4 py-2 rounded-lg">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="pt-32 pb-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="inline-block px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full text-xs font-semibold mb-4 uppercase tracking-widest italic">Available for Internships,Projects</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">
+                Building <span class="gradient-text">Scalable Digital</span> Experiences.
+            </h1>
+            <p class="text-lg text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Electronics & Computer Engineer transitioning into high-impact Web Development. Specializing in React, UI/UX strategy, and high-performance server architecture.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#projects" class="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">View My Work</a>
+                <a href="mailto:emorara79@gmail.com" class="bg-white border border-slate-200 text-slate-700 px-8 py-4 rounded-xl font-semibold hover:border-indigo-600 transition">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="mb-12">
+                <h2 class="text-3xl font-bold mb-2">Featured Projects</h2>
+                <div class="h-1 w-20 bg-indigo-600 rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="group border border-slate-100 rounded-2xl overflow-hidden hover:shadow-2xl transition duration-300">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center overflow-hidden">
+                        <img src="assets/heartland.png" alt="Project 1" class="group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3">
+                            <span class="text-[10px] bg-indigo-50 text-indigo-600 px-2 py-1 rounded uppercase font-bold">React.js</span>
+                            <span class="text-[10px] bg-sky-50 text-sky-600 px-2 py-1 rounded uppercase font-bold">Tailwind</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Afrikaan Heartland Adventure</h3>
+                        <p class="text-slate-500 text-sm mb-4 leading-relaxed">High-performance tourism portal optimized for mobile-first user journeys and 95+ SEO performance.</p>
+                        <a href="#" class="text-indigo-600 font-semibold text-sm inline-flex items-center group-hover:underline">View Case Study →</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group border border-slate-100 rounded-2xl overflow-hidden hover:shadow-2xl transition duration-300">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center overflow-hidden">
+                        <img src="assets/dashboard.png" alt="Project 2" class="group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3">
+                            <span class="text-[10px] bg-green-50 text-green-600 px-2 py-1 rounded uppercase font-bold">Python</span>
+                            <span class="text-[10px] bg-orange-50 text-orange-600 px-2 py-1 rounded uppercase font-bold">Power BI</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Interactive Data Dashboards</h3>
+                        <p class="text-slate-500 text-sm mb-4 leading-relaxed">Integrated Django backend with Power BI to visualize web traffic and user behavior for strategic insights.</p>
+                        <a href="#" class="text-indigo-600 font-semibold text-sm inline-flex items-center group-hover:underline">View Case Study →</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group border border-slate-100 rounded-2xl overflow-hidden hover:shadow-2xl transition duration-300">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center overflow-hidden">
+                        <img src="assets/electronic.png" alt="Project 3" class="group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3">
+                            <span class="text-[10px] bg-pink-50 text-pink-600 px-2 py-1 rounded uppercase font-bold">Figma</span>
+                            <span class="text-[10px] bg-slate-100 text-slate-600 px-2 py-1 rounded uppercase font-bold">UX Logic</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">STEM Literacy </h3>
+                        <p class="text-slate-500 text-sm mb-4 leading-relaxed">Designing functional prototypes for educational competitions, focusing on "Navigational Intelligence."</p>
+                        <a href="#" class="text-indigo-600 font-semibold text-sm inline-flex items-center group-hover:underline">View Case Study →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">Technical Expertise</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="p-6 bg-white rounded-2xl shadow-sm border border-slate-100">
+                    <h4 class="font-bold text-indigo-600 mb-4 uppercase text-xs tracking-widest">Frontend</h4>
+                    <ul class="text-sm space-y-2 text-slate-600">
+                        <li>React.js / JavaScript</li>
+                        <li>HTML5 / CSS3</li>
+                        <li>Tailwind / Bootstrap</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-white rounded-2xl shadow-sm border border-slate-100">
+                    <h4 class="font-bold text-indigo-600 mb-4 uppercase text-xs tracking-widest">Backend & Data</h4>
+                    <ul class="text-sm space-y-2 text-slate-600">
+                        <li>Python / Django</li>
+                        <li>SQL / PostgreSQL</li>
+                        <li>Power BI / Tableau</li>
+                        <li>Analytics Dashboards</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-white rounded-2xl shadow-sm border border-slate-100">
+                    <h4 class="font-bold text-indigo-600 mb-4 uppercase text-xs tracking-widest">Infrastructure</h4>
+                    <ul class="text-sm space-y-2 text-slate-600">
+                        <li>Linux / Win Server</li>
+                        <li>Git / Version Control</li>
+                        <li>SSL / DNS Config</li>
+                        <li>Hosting Admin</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-white rounded-2xl shadow-sm border border-slate-100">
+                    <h4 class="font-bold text-indigo-600 mb-4 uppercase text-xs tracking-widest">Design Tools</h4>
+                    <ul class="text-sm space-y-2 text-slate-600">
+                        <li>Figma Prototyping</li>
+                        <li>UI/UX Strategy</li>
+                        <li>User Journey Mapping</li>
+                        <li>Functional Design</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">Let's build the future together.</h2>
+            <p class="text-slate-400 mb-10">Currently seeking internship opportunities. Open to collaborative projects and creative challenges.</p>
+            <div class="flex flex-wrap justify-center gap-6 text-sm mb-12">
+                <a href="mailto:emorara79@gmail.com" class="hover:text-indigo-400">emorara79@gmail.com</a>
+                <span class="text-slate-700">|</span>
+                <span>+254 742 299 684</span>
+                <span class="text-slate-700">|</span>
+                <span>Nairobi, Kenya</span>
+            </div>
+            <div class="flex justify-center gap-6">
+                <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-indigo-600 transition">GH</a>
+                <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-indigo-600 transition">IN</a>
+            </div>
+            <p class="mt-20 text-slate-600 text-xs uppercase tracking-widest">&copy; 2026 Evans Morara Manyara. Built with Strategy & React Principles.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
